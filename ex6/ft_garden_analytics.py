@@ -152,7 +152,8 @@ class Vegetable(Plant):
 # plant est le nom du paramètre que je passe à la fonction quand je
 # l'appelle ex: (rose), et : Plant indique que cet objet est une
 # instance de classe Plant
-# et ps: pas de self en dehors d'une classe, représente l'instance courante de la classe
+# et ps: pas de self en dehors d'une classe, représente l'instance courante de
+# la classe
 def ft_get_stats(plant: Plant) -> None:
     print(f"[statistics for {plant._name}]")
     # display appartient à stats. plant est l'instance

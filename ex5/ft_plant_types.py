@@ -100,7 +100,6 @@ class Vegetable(Plant):
         self._nutritional_value += 0.5
 
 
-
 def ft_plant_types() -> None:
     rose = Flower("Rose", 10.0, 3, "red", 0.1)
     print("=== Garden Plant Types ===")
