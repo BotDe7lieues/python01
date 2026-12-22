@@ -93,7 +93,12 @@ class Vegetable(Plant):
 
     def age(self) -> None:
         super().age()
-        self._nutritional_value += 1
+        self._nutritional_value += 0.5
+
+    def grow(self) -> None:
+        super().grow()
+        self._nutritional_value += 0.5
+
 
 
 def ft_plant_types() -> None:
